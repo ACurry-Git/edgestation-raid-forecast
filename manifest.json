@@ -1,0 +1,42 @@
+{
+	"$schema": "./node_modules/@edgestation/sdk/manifest.schema.json",
+	"name": "Raid Forecast",
+	"version": "1.0.0",
+	"description": "ARC Raiders map conditions for Europe and North America side by side: what runs on every map now and next hour, with a countdown to the hourly change. Data from MetaForge.",
+	"author": "ACurry-Git",
+	"main": "dist/main.js",
+	"icon": "icon.svg",
+	"size": { "w": 4, "h": 2 },
+	"permissions": ["fetch", "links"],
+	"settings": [
+		{
+			"key": "watched",
+			"label": "Conditions to highlight (comma list)",
+			"type": "text",
+			"default": "Night Raid, Matriarch",
+			"placeholder": "Night Raid, Matriarch, Cold Snap"
+		},
+		{
+			"key": "colors",
+			"label": "Colors",
+			"type": "select",
+			"default": "blue",
+			"options": [
+				{ "value": "blue", "label": "Match EdgeStation" },
+				{ "value": "mint", "label": "Mint" }
+			]
+		},
+		{
+			"key": "hours",
+			"label": "Time format",
+			"type": "select",
+			"default": "auto",
+			"options": [
+				{ "value": "auto", "label": "Automatic" },
+				{ "value": "12", "label": "12-hour (AM/PM)" },
+				{ "value": "24", "label": "24-hour" }
+			]
+		}
+	],
+	"minAppVersion": "0.12.0"
+}
